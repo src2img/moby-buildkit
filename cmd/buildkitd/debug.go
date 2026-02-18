@@ -10,7 +10,7 @@ import (
 	"io"
 	"maps"
 	"net/http"
-	"net/http/pprof"
+	"net/http/pprof" // #nosec G108: setupDebugHandlers is only invoked from main.go if a debug address is configured
 	"os"
 	"runtime"
 	"slices"
